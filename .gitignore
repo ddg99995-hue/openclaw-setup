@@ -1,0 +1,16 @@
+# OpenClaw 敏感資料
+.openclaw/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 對話記憶（可能包含敏感內容）
+memory/*.json
+
+# 系統檔案
+.DS_Store
+Thumbs.db
